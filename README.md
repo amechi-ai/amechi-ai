@@ -1,12 +1,14 @@
-# Amechi Isiekwena
+# John Amechi Isiekwena
 
-**Legal Engineering · AI Product Development · Commercial Law · AI Governance**
+**Legal Engineering, AI Product Development & Commercial Law**
 
-Ontario, Canada · [LinkedIn](https://www.linkedin.com/in/amechi-isiekwena-769b7338/)
+Toronto, Ontario, Canada · [LinkedIn](https://www.linkedin.com/in/amechi-isiekwena-769b7338/)
 
 ## Bridging law, business & intelligent systems
 
-I am a commercial legal professional with 16 years of experience and a self-directed technical background. I translate legal and business requirements into practical technology solutions, bringing legal reasoning, product management and AI governance into the development process.
+I am a commercial legal professional with 16 years of commercial legal and contract management experience, alongside IT leadership and a self-directed technical background. I translate legal and business requirements into practical technology solutions, bringing legal reasoning, product management and AI governance into the development process.
+
+My work includes developing and implementing AI-powered legal solutions, leading product management for enterprise business applications, and delivering enterprise workflow automation and digital transformation.
 
 My approach connects the problem a product needs to solve with the workflows, controls and evidence needed to make it useful and accountable.
 
@@ -18,7 +20,9 @@ My approach connects the problem a product needs to solve with the workflows, co
 | AI product development | Shape use cases, prototype solutions and evaluate AI-assisted workflows against practical user needs. |
 | Commercial law | Bring commercial judgement, contract analysis and risk allocation into product and process decisions. |
 | Product management | Connect discovery, requirements, prioritisation and iteration with business outcomes. |
+| Agentic AI | Explore agentic AI architecture, AI evaluation and technically enforceable safeguards. |
 | AI governance | Explore agent authority, authorisation boundaries, human oversight and evidence-based evaluation. |
+| Enterprise automation | Apply workflow automation and digital transformation to business processes. |
 
 ## Self-directed technical practice
 
